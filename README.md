@@ -1,3 +1,5 @@
+Building on work from [nbody](https://github.com/tomszwarcer/nbody)
+
 An interactive n-body simulator intended to give intuition for the motion of massive bodies under gravity.
 
 To run: `python3 gravitance.py`
